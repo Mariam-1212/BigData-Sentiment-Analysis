@@ -1,0 +1,6 @@
+data/
+*.csv
+*.zip
+*.parquet
+*.model
+*.tgz
