@@ -1,0 +1,28 @@
+# ── Apache Spark ──────────────────────────────────────────────────────────────
+pyspark==3.5.0
+
+# ── Deep Learning / Transformers ─────────────────────────────────────────────
+torch>=2.0.0
+transformers>=4.35.0
+datasets>=2.14.0
+accelerate>=0.24.0
+
+# ── NLP ───────────────────────────────────────────────────────────────────────
+spacy>=3.7.0
+# After installing: python -m spacy download en_core_web_sm
+
+# ── Knowledge Graph / Visualization ──────────────────────────────────────────
+networkx>=3.0
+matplotlib>=3.7.0
+pyvis>=0.3.2
+
+# ── Data Science ─────────────────────────────────────────────────────────────
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# ── Translation ───────────────────────────────────────────────────────────────
+googletrans==4.0.0-rc1
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+tqdm>=4.65.0
